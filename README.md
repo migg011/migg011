@@ -1,8 +1,19 @@
-<h1 align="center">Olá, eu sou o Miguel 👋</h1>
+<h1 align="center">Opa! Prazer, Miguel 👋</h1>
 
 <p align="center">
-  Técnico em Desenvolvimento de Software · 3º semestre
+  Estudante de Desenvolvimento de Software em Manaus, focado em back-end e bancos de dados.<br/>
+  Construindo projetos com Angular, FastAPI e PostgreSQL, e buscando meu primeiro estágio.
 </p>
+
+<hr>
+
+<p align="center">
+  🧑‍💻 Téc. Desenvolvimento de Software · 3º semestre - FPFtech
+</p>
+
+<div align="center">
+  <img src="https://raw.githubusercontent.com/migg011/migg011/output/snake.svg" alt="Snake animation" />
+</div>
 
 ---
 
@@ -22,7 +33,7 @@
 <h3 align="center">🛠️ My Stack</h3>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,js,django,angular" alt="Python, JavaScript, Django, Angular" />
+  <img src="https://skillicons.dev/icons?i=python,js,django,angular,postgres" alt="Python, JavaScript, Django, Angular, PostgreSQL" />
 </p>
 
 ---
@@ -30,15 +41,10 @@
 <h3 align="center">📊 GitHub Stats</h3>
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=migg011&show_icons=true&theme=dark&bg_color=0D1117&title_color=FFF700&icon_color=FFF700&text_color=FFFFFF&ring_color=FFF700&hide_border=false&border_color=FFF700" alt="GitHub Stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=migg011&layout=compact&theme=dark&bg_color=0D1117&title_color=FFF700&text_color=FFFFFF&border_color=FFF700" alt="Top Languages" />
+  <a href="https://github.com/migg011">
+    <img src="https://streak-stats.demolab.com?user=migg011&theme=dark&background=0D1117&ring=FFF700&fire=FFF700&currStreakLabel=FFF700&currStreakNum=FFFFFF&sideNums=FFFFFF&border=FFF700" alt="GitHub Streak" />
+  </a>
+  <a href="https://github.com/migg011">
+    <img height="170" src="https://github-stats-extended.vercel.app/api?username=migg011&show_icons=true&theme=dark&bg_color=0D1117&title_color=FFF700&icon_color=FFF700&text_color=FFFFFF&ring_color=FFF700&hide_border=false&border_color=FFF700" alt="GitHub Stats" />
+  </a>
 </p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=migg011&theme=dark&background=0D1117&ring=FFF700&fire=FFF700&currStreakLabel=FFF700&currStreakNum=FFFFFF&sideNums=FFFFFF&border=FFF700" alt="GitHub Streak" />
-</p>
-
-
-<div align="center">
-  <img src="https://raw.githubusercontent.com/migg011/migg011/output/snake.svg" alt="Snake animation" />
-</div>
