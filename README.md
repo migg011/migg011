@@ -33,7 +33,7 @@
 <h2 align="center">🛠️ My Stack</h2>
 
 <p align="center">
-  <img height="60" src="https://skillicons.dev/icons?i=python,js,django,angular,postgres" alt="Python, JavaScript, Django, Angular, PostgreSQL" />
+  <img height="60" src="https://skillicons.dev/icons?i=python,js,ts,django,angular,postgres" alt="Python, JavaScript, TypeScript, Django, Angular, PostgreSQL" />
 </p>
 
 
