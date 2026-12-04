@@ -37,3 +37,8 @@
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=migg011&theme=dark&background=0D1117&ring=FFF700&fire=FFF700&currStreakLabel=FFF700&currStreakNum=FFFFFF&sideNums=FFFFFF&border=FFF700" alt="GitHub Streak" />
 </p>
+
+
+<div align="center">
+  <img src="https://raw.githubusercontent.com/migg011/migg011/output/snake.svg" alt="Snake animation" />
+</div>
