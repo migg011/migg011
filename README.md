@@ -4,51 +4,46 @@
   </a>
 </p>
 
-<p align="center">
+<h3 align="center">
   Estudante de Desenvolvimento de Software em Manaus, focado em back-end e bancos de dados.<br/>
   Construindo projetos com Angular, FastAPI e PostgreSQL, e buscando meu primeiro estágio.
-</p>
+</h3>
 
 <hr>
 
-<p align="center">
-  🧑‍💻 Téc. Desenvolvimento de Software · 3º semestre - FPFtech
-</p>
+<h4 align="center">
+  - 🧑‍💻 Téc. Desenvolvimento de Software · 3º semestre - FPFtech
+</h4>
 
 <div align="center">
   <img src="https://raw.githubusercontent.com/migg011/migg011/output/snake.svg" alt="Snake animation" />
 </div>
 
----
-
-<h3 align="center">📬 My Contact</h3>
+<h2 align="center">📬 My Contact</h2>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/miguelb-/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+    <img height="40" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
   <a href="mailto:antoniommoutinho22@gmail.com">
-    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+    <img height="40" src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
 </p>
 
----
-
-<h3 align="center">🛠️ My Stack</h3>
+<h2 align="center">🛠️ My Stack</h2>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,js,django,angular,postgres" alt="Python, JavaScript, Django, Angular, PostgreSQL" />
+  <img height="60" src="https://skillicons.dev/icons?i=python,js,django,angular,postgres" alt="Python, JavaScript, Django, Angular, PostgreSQL" />
 </p>
 
----
 
-<h3 align="center">📊 GitHub Stats</h3>
+<h2 align="center">📊 GitHub Stats</h2>
 
 <p align="center">
   <a href="https://github.com/migg011">
-    <img src="https://streak-stats.demolab.com?user=migg011&theme=dark&background=0D1117&ring=FFF700&fire=FFF700&currStreakLabel=FFF700&currStreakNum=FFFFFF&sideNums=FFFFFF&border=FFF700" alt="GitHub Streak" />
+    <img height="190" src="https://streak-stats.demolab.com?user=migg011&theme=dark&background=0D1117&ring=FFF700&fire=FFF700&currStreakLabel=FFF700&currStreakNum=FFFFFF&sideNums=FFFFFF&border=FFF700" alt="GitHub Streak" />
   </a>
   <a href="https://github.com/migg011">
-    <img height="170" src="https://github-stats-extended.vercel.app/api?username=migg011&show_icons=true&theme=dark&bg_color=0D1117&title_color=FFF700&icon_color=FFF700&text_color=FFFFFF&ring_color=FFF700&hide_border=false&border_color=FFF700" alt="GitHub Stats" />
+    <img height="190" src="https://github-stats-extended.vercel.app/api?username=migg011&show_icons=true&theme=dark&bg_color=0D1117&title_color=FFF700&icon_color=FFF700&text_color=FFFFFF&ring_color=FFF700&hide_border=false&border_color=FFF700" alt="GitHub Stats" />
   </a>
 </p>
