@@ -30,10 +30,10 @@
 <h3 align="center">📊 GitHub Stats</h3>
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=SEU_USUARIO&show_icons=true&theme=dark&bg_color=0D1117&title_color=FFF700&icon_color=FFF700&text_color=FFFFFF&ring_color=FFF700&hide_border=false&border_color=FFF700" alt="GitHub Stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SEU_USUARIO&layout=compact&theme=dark&bg_color=0D1117&title_color=FFF700&text_color=FFFFFF&border_color=FFF700" alt="Top Languages" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=migg011&show_icons=true&theme=dark&bg_color=0D1117&title_color=FFF700&icon_color=FFF700&text_color=FFFFFF&ring_color=FFF700&hide_border=false&border_color=FFF700" alt="GitHub Stats" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=migg011&layout=compact&theme=dark&bg_color=0D1117&title_color=FFF700&text_color=FFFFFF&border_color=FFF700" alt="Top Languages" />
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=SEU_USUARIO&theme=dark&background=0D1117&ring=FFF700&fire=FFF700&currStreakLabel=FFF700&currStreakNum=FFFFFF&sideNums=FFFFFF&border=FFF700" alt="GitHub Streak" />
+  <img src="https://streak-stats.demolab.com?user=migg011&theme=dark&background=0D1117&ring=FFF700&fire=FFF700&currStreakLabel=FFF700&currStreakNum=FFFFFF&sideNums=FFFFFF&border=FFF700" alt="GitHub Streak" />
 </p>
