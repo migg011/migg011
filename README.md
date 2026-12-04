@@ -1,4 +1,8 @@
-<h1 align="center">Opa! Prazer, Miguel 👋</h1>
+<p align="center">
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=Tilt+Warp&size=40&duration=4000&pause=1000&color=F7E121&center=true&width=800&height=70&lines=Opa!+Prazer%2C+me+chamo+Miguel+%E2%9C%8C%EF%B8%8F" alt="Typing SVG" />
+  </a>
+</p>
 
 <p align="center">
   Estudante de Desenvolvimento de Software em Manaus, focado em back-end e bancos de dados.<br/>
